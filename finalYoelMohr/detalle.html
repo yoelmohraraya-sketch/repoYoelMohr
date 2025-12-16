@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./CSS/styles.css">
+    <title>Café Aurora - Detalle de producto</title>
+</head>
+
+<body>
+    <header class="main-header">
+        <h1 class="logo">
+            <a href="index.html">☕ Café Aurora</a>
+        </h1>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#productos">Nuestro Café</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon">
+            <a href="carrito.html">🛒 <span id="contador-carrito">0</span></a>
+        </div>
+        <form id="search-form" class="search-bar">
+            <input type="text" id="search-input" placeholder="Buscar Origen (Colombia, Kenia...)">
+            <button type="submit">Buscar</button>
+        </form>
+    </header>
+
+    <main>
+        <section class="seccion-productos">
+             <article class="producto" id="producto-card">
+                <img id="prod-img" src="" alt="Imagen del producto">
+                <h3 id="prod-title"></h3>
+                <p id="prod-price"></p>
+                <a id="buy-btn" href="./carrito.html" class="compra">Agregar al carrito</a>
+            </article>
+        </section>
+
+        <section id="product-full">
+            <h2 id="prod-brand"></h2>
+            <h3 id="prod-name"></h3>
+            <h4 id="prod-price-big"></h4>
+
+            <h3 class="tamaño">Tamaño: <span id="prod-size">-</span></h3>
+
+            <div class="descp">
+                <h3>Descripción:</h3>
+                <p id="prod-longdesc"></p>
+            </div>
+
+            <div class="detalle-reseñas">
+                <h3>Reseñas:</h3>
+                <div class="seccion-reseñas" id="reviews"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Todos los derechos reservados</p>
+    </footer>
+    
+   <script src="JS/detalle.js"></script> 
+
+
+</body>
+</html>

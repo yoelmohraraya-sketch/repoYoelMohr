@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Aurora | Tu Carrito de Compras</title>
+    <meta name="description" content="Revisa y gestiona los productos de café y accesorios que tienes en tu carrito de compras de Café Aurora.">
+    
+    <link rel="stylesheet" href="./CSS/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="logo">
+            <img src="./img/logo-cafe-aurora.png" width="300" height="100" alt="Logotipo de Café Aurora. Una taza de café." class="logo">
+        </div>
+
+        <form action="./buscar-resultadso.html" method="GET" class="buscador" role="search">
+            <label for="search-input" class="sr-only">Buscar productos:</label>
+            <input type="text" id="search-input" name="buscar" placeholder="Buscar..." value="">
+            <button type="submit" aria-label="Iniciar búsqueda">Buscar</button>
+        </form>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="./index.html" aria-label="Volver a la página de inicio">Volver a inicio</a></li>
+                <li><a href="#" aria-label="Carrito de compras">🛒 Carrito (<span id="contador-carrito">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="carrito-main-content">
+        <h1 class="titulo-carrito">🛒 Tu Carrito de Compras</h1>
+        
+        <section id="productos-carrito-lista" class="lista-carrito-contenedor">
+            <p id="carrito-vacio-mensaje" style="text-align: center; margin-top: 50px; font-size: 1.2rem;">Tu carrito está vacío.</p>
+        </section>
+
+        <section id="resumen-carrito" class="resumen-carrito-contenedor" style="display:none;">
+            <h2>Resumen de la Compra</h2>
+            <div class="carrito-total">
+                <p>Subtotal:</p>
+                <p id="carrito-subtotal">$0.00</p>
+            </div>
+            <div class="carrito-total final">
+                <p>Total a Pagar:</p>
+                <p id="carrito-total-final">$0.00</p>
+            </div>
+            
+            <button id="btn-vaciar-carrito" class="btn-accion vaciar">Vaciar Carrito</button>
+            <button id="btn-finalizar-compra" class="btn-accion finalizar">Finalizar Compra (Simulación)</button>
+        </section>
+
+    </main>
+    
+    <footer class="main-footer">
+        <p>&copy; 2025 - Café Aurora. Todos los derechos reservados</p>
+    </footer>
+    
+    <script src="./JS/carrito.js"></script>
+</body>
+</html>

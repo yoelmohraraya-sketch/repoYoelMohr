@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Aurora - Granos de Origen y Blends</title>
+    <link rel="stylesheet" href="CSS/styles.css"> 
+</head>
+<body>
+
+    <header class="main-header">
+        <h1 class="logo">
+            <a href="index.html">☕ Café Aurora</a>
+        </h1>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#productos">Nuestro Café</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon">
+            <a href="carrito.html">🛒 <span id="contador-carrito">0</span></a>
+        </div>
+        <form id="search-form" class="search-bar">
+            <input type="text" id="search-input" placeholder="Buscar Origen (Colombia, Kenia...)">
+            <button type="submit">Buscar</button>
+        </form>
+    </header>
+
+    <main>
+        <section class="hero-banner">
+            <h2>El Arte del Tueste Artesanal</h2>
+            <p>Descubre granos de origen único, tostados a la perfección en pequeños lotes.</p>
+            <a href="#productos" class="btn-primary">Explorar Colección</a>
+        </section>
+
+        <h2 class="titulo-productos" id="productos">☕ Nuestros Granos de Origen</h2>
+        <section id="productos-contenedor" class="seccion-productos"> 
+            </section>
+
+        <h2 class="titulo-reseñas">Lo que dicen nuestros clientes</h2>
+        <section id="reseñas-contenedor" class="seccion-reseñas">
+            </section>
+
+        <section class="seccion-contacto" id="contacto">
+            <h2 class="titulo-contacto">✉️ Contáctanos</h2>
+            <form id="contact-form" class="contact-form">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                
+                <button type="submit" class="btn-primary">Enviar Mensaje</button>
+                <p id="form-message" style="display: none; margin-top: 10px;"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2024 Café Aurora. Todos los derechos reservados.</p>
+        <div class="social-links">
+            <a href="#">Instagram</a> |
+            <a href="#">Facebook</a>
+        </div>
+    </footer>
+
+    <script src="JS/index.js"></script>
+ 
+</body>
+</html>
